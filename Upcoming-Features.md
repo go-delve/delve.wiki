@@ -1,0 +1,3 @@
+* In-scope variable setting
+* Editor integration
+* More...
