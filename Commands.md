@@ -1,0 +1,30 @@
+Once inside a debugging session, the following commands may be used:
+
+* `help` - Prints the help message.
+
+* `break` - Set a breakpoint. Example: `break foo.go:13` or `break main.main`.
+
+* `continue` - Run until breakpoint or program termination.
+
+* `step` - Single step through program.
+
+* `next` - Step over to next source line.
+
+* `threads` - Print status of all traced threads.
+
+* `thread $tid` - Switch to another thread.
+
+* `goroutines` - Print status of all goroutines.
+
+* `breakpoints` - Print information on all active breakpoints.
+
+* `print $var` - Evaluate a variable.
+
+* `info $type [regex]` - Outputs information about the symbol table. An optional regex filters the list. Example `info funcs unicode`. Valid types are:
+  * `args` - Prints the name and value of all arguments to the current function
+  * `funcs` - Prints the name of all defined functions
+  * `locals` - Prints the name and value of all local variables in the current context
+  * `sources` - Prints the path of all source files
+  * `vars` - Prints the name and value of all package variables in the app. Any variable that is not local or arg is considered a package variables
+
+* `exit` - Exit the debugger.
