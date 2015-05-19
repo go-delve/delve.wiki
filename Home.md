@@ -1,1 +1,1 @@
-Welcome to the delve wiki!
+Welcome to the Delve wiki!
