@@ -24,4 +24,6 @@ If you are on OS X a few extra steps must be taken. You must create a self signe
 All `make` commands assume a CERT environment variables that contains the name of the cert you created above.
 Following that you can `CERT=mycert make install` which should install the binary and codesign it. For running tests, simply run `CERT=mycert make test`.
 
+The Makefile also assumes that `GOPATH` is single-valued, not colon-separated.
+
 The makefile is only necessary to help facilitate the process of building and codesigning.
