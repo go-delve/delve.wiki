@@ -26,5 +26,6 @@ Once inside a debugging session, the following commands may be used:
   * `locals` - Prints the name and value of all local variables in the current context
   * `sources` - Prints the path of all source files
   * `vars` - Prints the name and value of all package variables in the app. Any variable that is not local or arg is considered a package variables
+  * `regs` - Prints the contents of CPU registers.
 
 * `exit` - Exit the debugger.
