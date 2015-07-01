@@ -2,7 +2,9 @@ Once inside a debugging session, the following commands may be used:
 
 * `help` - Prints the help message.
 
-* `break` - Set a breakpoint. Example: `break foo.go:13` or `break main.main`.
+* `break` - (break <address> [-stack <n>|-goroutine|<variable name>]*) Set a breakpoint. Example: `break foo.go:13` or `break main.main`.
+
+* `trace` - Set a tracepoint. Syntax identical to breakpoints.
 
 * `continue` - Run until breakpoint or program termination.
 
