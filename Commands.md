@@ -2,6 +2,8 @@ Once inside a debugging session, the following commands may be used:
 
 * `help` - Prints the help message.
 
+* `restart` - Restarts the process, killing the current one if it is running.
+
 * `break` - (break <address> [-stack <n>|-goroutine|<variable name>]*) Set a breakpoint. Example: `break foo.go:13` or `break main.main`.
 
 * `trace` - Set a tracepoint. Syntax identical to breakpoints.
