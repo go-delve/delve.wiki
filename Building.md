@@ -18,11 +18,12 @@ If you are on OS X a few extra steps must be taken. You must create a self signe
 * Click several times on “Continue” until you get to the “Specify a Location For The Certificate” screen, then set “Keychain to System”.
 * If you can't store the certificate in the “System” keychain, create it in the “login” keychain, then export it. You can then import it into the “System” keychain.
 * In keychains select “System”, and you should find your new certificate. Use the context menu for the certificate, select “Get Info”, open the “Trust” item, and set “Code Signing” to “Always Trust”.
+* [At least on Yosemite:] In keychains select category Keys -> dlv-cert -> right click -> GetInfo -> Access Control -> select "Allow all applications to access this item" -> Save Changes.
 * You must quit “Keychain Access” application in order to use the certificate and restart “taskgated” service by killing the current running “taskgated” process. Alternatively you can restart your computer.
-* Run the following: `CERT=$mycert make install`, which will install the binary and codesign it.
+* Run the following: `CERT=dlv-cert make install`, which will install the binary and codesign it.
 
 All `make` commands assume a CERT environment variables that contains the name of the cert you created above.
-Following that you can `CERT=mycert make install` which should install the binary and codesign it. For running tests, simply run `CERT=mycert make test`.
+Following that you can `CERT=dlv-cert make install` which should install the binary and codesign it. For running tests, simply run `CERT=dlv-cert make test`.
 
 The Makefile also assumes that `GOPATH` is single-valued, not colon-separated.
 
