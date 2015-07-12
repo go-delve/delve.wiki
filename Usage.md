@@ -6,6 +6,12 @@ The debugger can be launched in three ways:
 	$ dlv run
 	```
 
+* Run program with tracepoints set at functions matching [regexp]:
+
+	```
+	$ dlv trace [regexp]
+	```
+
 * Compile test binary, run and attach:
 
 	```
