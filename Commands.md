@@ -4,7 +4,7 @@ Once inside a debugging session, the following commands may be used:
 
 * `restart` - Restarts the process, killing the current one if it is running.
 
-* `break` - (break <address> [-stack <n>|-goroutine|<variable name>]*) Set a breakpoint. Example: `break foo.go:13` or `break main.main`.
+* `break` - (break \<address\> [-stack \<n\>|-goroutine|\<variable name\>]*) Set a breakpoint. Example: `break foo.go:13` or `break main.main`.
 
 * `trace` - Set a tracepoint. Syntax identical to breakpoints.
 
@@ -31,5 +31,7 @@ Once inside a debugging session, the following commands may be used:
   * `sources` - Prints the path of all source files
   * `vars` - Prints the name and value of all package variables in the app. Any variable that is not local or arg is considered a package variables
   * `regs` - Prints the contents of CPU registers.
+
+* `stack` [ \<depth\> [ \<goroutine id\> ] ] - Prints the stacktrace of the current goroutine, up to `\<depth\>`. `\<depth\>` defaults to 10, pass a second argument to print the stacktrace of a different goroutine.
 
 * `exit` - Exit the debugger.
