@@ -29,3 +29,13 @@ The debugger can be launched in three ways:
 	```
 	$ sudo dlv attach 44839
 	```
+
+## Passing arguments
+
+Delve will pass any arguments after `dlv run|test|trace` to the newly created process. In order to pass flags to the new process use `--` followed by the flags.
+
+### Examples
+
+  $ dlv run -- -http=:6060
+  
+  $ dlv run arg1 -- -flag1 -flag2
