@@ -36,6 +36,6 @@ Delve will pass any arguments after `dlv run|test|trace` to the newly created pr
 
 ### Examples
 
-  $ dlv run -- -http=:6060
+    $ dlv run -- -http=:6060
   
-  $ dlv run arg1 -- -flag1 -flag2
+    $ dlv run arg1 -- -flag1 -flag2
