@@ -1,3 +1,3 @@
 * In-scope variable setting
-* Editor integration
+* Ability to call functions
 * More...
