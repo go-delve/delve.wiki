@@ -24,13 +24,17 @@ Once inside a debugging session, the following commands may be used:
 
 * `print $var` - Evaluate a variable.
 
-* `info $type [regex]` - Outputs information about the symbol table. An optional regex filters the list. Example `info funcs unicode`. Valid types are:
-  * `args` - Prints the name and value of all arguments to the current function
-  * `funcs` - Prints the name of all defined functions
-  * `locals` - Prints the name and value of all local variables in the current context
-  * `sources` - Prints the path of all source files
-  * `vars` - Prints the name and value of all package variables in the app. Any variable that is not local or arg is considered a package variables
-  * `regs` - Prints the contents of CPU registers.
+* `args` - Prints the name and value of all arguments to the current function
+  
+* `funcs` - Prints the name of all defined functions
+  
+* `locals` - Prints the name and value of all local variables in the current context
+  
+* `sources` - Prints the path of all source files
+  
+* `vars` - Prints the name and value of all package variables in the app. Any variable that is not local or arg is considered a package variables
+  
+* `regs` - Prints the contents of CPU registers.
 
 * `stack [ <depth> [ <goroutine id> ] ]` - Prints the stacktrace of the current goroutine, up to `<depth>`. `<depth>` defaults to 10, pass a second argument to print the stacktrace of a different goroutine.
 
