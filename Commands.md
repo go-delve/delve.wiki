@@ -6,6 +6,8 @@ Once inside a debugging session, the following commands may be used:
 
 * `break (break <address> [-stack <n>|-goroutine|<variable name>]*)` - Set a breakpoint. Example: `break foo.go:13` or `break main.main`. For the syntax of *address* see [Location Specifiers](Location-specifiers).
 
+* `clear $breakpointID` - remove select breakpoint
+
 * `trace` - Set a tracepoint. Syntax identical to breakpoints.
 
 * `continue` - Run until breakpoint or program termination.
