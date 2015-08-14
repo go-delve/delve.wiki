@@ -3,7 +3,7 @@ The debugger can be launched in three ways:
 * Compile, run, and attach in one step:
 
 	```
-	$ dlv run
+	$ dlv debug
 	```
 
 * Run program with tracepoints set at functions matching [regexp]:
