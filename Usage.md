@@ -32,7 +32,7 @@ The debugger can be launched in three ways:
 
 ### Passing arguments
 
-Delve will pass any arguments after `dlv run|test|trace` to the newly created process. In order to pass flags to the new process use `--` followed by the flags.
+Delve will pass any arguments after `dlv debug|test|trace` to the newly created process. In order to pass flags to the new process use `--` followed by the flags.
 
 #### Examples
 
