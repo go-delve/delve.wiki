@@ -40,4 +40,6 @@ Once inside a debugging session, the following commands may be used:
 
 * `stack [ <depth> [ <goroutine id> ] ]` - Prints the stacktrace of the current goroutine, up to `<depth>`. `<depth>` defaults to 10, pass a second argument to print the stacktrace of a different goroutine.
 
+* `list` - list <linespec>.  Show source around current point or provided linespec.
+
 * `exit` - Exit the debugger.
