@@ -22,6 +22,10 @@ Once inside a debugging session, the following commands may be used:
 
 * `goroutines` - Print status of all goroutines.
 
+* `goroutine [<n> [<command>]]` - Prints current goroutine without arguments. Switch to a different goroutine with one argument. If a command is specified it will execute it on the specified goroutine. Command must be one of: `frame`, `locals`, `args` and `print`.
+
+* `frame <n> <command>` - Executes a command on a different stackframe. Command must be one of: `goroutine`, `locals`, `args` and `print`.
+
 * `breakpoints` - Print information on all active breakpoints.
 
 * `print $var` - Evaluate a variable.
