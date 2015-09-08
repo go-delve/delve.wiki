@@ -39,3 +39,5 @@ Delve will pass any arguments after `dlv debug|test|trace` to the newly created 
     $ dlv debug -- -http=:6060
   
     $ dlv debug arg1 -- -flag1 -flag2
+
+    $ dlv test -- -test.run TestName
