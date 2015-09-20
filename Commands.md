@@ -42,7 +42,7 @@ Once inside a debugging session, the following commands may be used:
   
 * `regs` - Prints the contents of CPU registers.
 
-* `stack [ <depth> [ <goroutine id> ] ]` - Prints the stacktrace of the current goroutine, up to `<depth>`. `<depth>` defaults to 10, pass a second argument to print the stacktrace of a different goroutine.
+* `stack [ <depth> ] [ -full ]` - Prints the stacktrace of the current goroutine, up to `<depth>` frames (by default 10). With the flag `-full` it will also print, for each stack frame, the value of all its arguments and local variables.
 
 * `list` - list <linespec>.  Show source around current point or provided linespec.
 
