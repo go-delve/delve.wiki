@@ -1,16 +1,18 @@
 Delve requires Go 1.4 or greater to build.
 
-```
-go get -u github.com/derekparker/delve/cmd/dlv
-```
-
 #### Linux
+
+##### 1) Install the binary
+
+        $ make install
 
 You're done!
 
 #### OS X
 
-If you are on OS X a few extra steps must be taken. You must create a self signed certificate and sign the binary with it:
+##### 1) Create the Cert
+
+You must create a self signed certificate and sign the binary with it:
 
 * Open application “Keychain Access” (/Applications/Utilities/Keychain Access.app)
 * Open menu /Keychain Access/Certificate Assistant/Create a Certificate...
@@ -24,6 +26,10 @@ If you are on OS X a few extra steps must be taken. You must create a self signe
 
 All `make` commands assume a CERT environment variables that contains the name of the cert you created above.
 Following that you can `CERT=dlv-cert make install` which should install the binary and codesign it. For running tests, simply run `CERT=dlv-cert make test`.
+
+##### 2) Install the binary
+
+        $ CERT=mycert make install
 
 The Makefile also assumes that `GOPATH` is single-valued, not colon-separated.
 
