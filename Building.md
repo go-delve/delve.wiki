@@ -1,4 +1,4 @@
-Delve requires Go 1.4 or greater to build.
+Delve requires Go 1.5 or greater to build and expects `GO15VENDOREXPERIMENT` to be set properly.
 
 #### Linux
 
