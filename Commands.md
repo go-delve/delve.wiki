@@ -28,7 +28,9 @@ Once inside a debugging session, the following commands may be used:
 
 * `breakpoints` - Print information on all active breakpoints.
 
-* `print $var` - Evaluate a variable.
+* `print <variable>` - Evaluate a variable.
+
+* `set <variable> <value>` - Changes the value of a variable (only implemented for numeric variables).
 
 * `args` - Prints the name and value of all arguments to the current function
   
