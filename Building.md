@@ -3,10 +3,16 @@ Delve requires Go 1.5 or greater to build and expects `GO15VENDOREXPERIMENT` to 
 #### Linux
 
 ##### 1) Install the binary
-
+```
         $ make install
+```
 
-You're done!
+You're done! If that didn't seem to work correctly, the follow works to retrieve dependencies and install to $GOPATH/bin
+
+```
+go get -v -u github.com/peterh/liner github.com/derekparker/delve/cmd/dlv
+```
+
 
 #### OS X
 
@@ -28,9 +34,9 @@ All `make` commands assume a CERT environment variables that contains the name o
 Following that you can `CERT=dlv-cert make install` which should install the binary and codesign it. For running tests, simply run `CERT=dlv-cert make test`.
 
 ##### 2) Install the binary
-
+```
         $ CERT=mycert make install
-
+```
 The Makefile also assumes that `GOPATH` is single-valued, not colon-separated.
 
 The makefile is only necessary to help facilitate the process of building and codesigning.
