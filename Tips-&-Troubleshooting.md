@@ -17,3 +17,11 @@ If you are prompted with this when running `dlv`:
     "Developer tools access needs to take control of another process for debugging to continue. Type your password to allow this"
 
 Try running `DevToolsSecurity -enable` to eliminate the prompt. See `man DevToolsSecurity` for more information.
+
+
+#### Unix
+
+##### Install with "go get" ($GOPATH/bin)
+```
+go get -v -u github.com/peterh/liner github.com/derekparker/delve/cmd/dlv
+```
