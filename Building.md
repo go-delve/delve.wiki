@@ -7,7 +7,7 @@ Delve requires Go 1.5 or greater to build and expects `GO15VENDOREXPERIMENT` to 
         $ make install
 ```
 
-You're done! If that didn't seem to work correctly, the follow works to retrieve dependencies and install to $GOPATH/bin
+You're done! If that didn't seem to work correctly, the following works to retrieve dependencies and install to $GOPATH/bin
 
 ```
 go get -v -u github.com/peterh/liner github.com/derekparker/delve/cmd/dlv
