@@ -35,7 +35,7 @@ Following that you can `CERT=dlv-cert make install` which should install the bin
 
 ##### 2) Install the binary
 ```
-        $ CERT=mycert make install
+        $ GO15VENDOREXPERIMENT=1 CERT=mycert make install
 ```
 The Makefile also assumes that `GOPATH` is single-valued, not colon-separated.
 
