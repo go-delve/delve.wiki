@@ -1,10 +1,10 @@
-Delve requires Go 1.5 or greater to build and expects `GO15VENDOREXPERIMENT` to be set properly.
+Delve requires Go 1.5 or greater to build and expects `GO15VENDOREXPERIMENT` to be set properly (see: [Go 1.5 Vendor Experiment](https://docs.google.com/document/d/1Bz5-UB7g2uPBdOx-rw5t9MxJwkfpx90cqG9AFL0JAYo/)).
 
 #### Linux
 
 ##### 1) Install the binary
 ```
-        $ make install
+$ GO15VENDOREXPERIMENT=1 make install
 ```
 
 You're done! If that didn't seem to work correctly, the following works to retrieve dependencies and install to $GOPATH/bin
@@ -31,11 +31,13 @@ You must create a self signed certificate and sign the binary with it:
 * Run the following: `CERT=dlv-cert make install`, which will install the binary and codesign it.
 
 All `make` commands assume a CERT environment variables that contains the name of the cert you created above.
-Following that you can `CERT=dlv-cert make install` which should install the binary and codesign it. For running tests, simply run `CERT=dlv-cert make test`.
+Following that you can `CERT=dlv-cert make install` which should install the binary and codesign it. For running tests, simply run `GO15VENDOREXPERIMENT=1 CERT=dlv-cert make test`.
 
 ##### 2) Install the binary
+
+Provide the `GO15VENDOREXPERIMENT` and `CERT` env vars and type `make install`. The `GO15VENDOREXPERIMENT` env var simply opts into the [Go 1.5 Vendor Experiment](https://docs.google.com/document/d/1Bz5-UB7g2uPBdOx-rw5t9MxJwkfpx90cqG9AFL0JAYo/).
 ```
-        $ GO15VENDOREXPERIMENT=1 CERT=mycert make install
+$ GO15VENDOREXPERIMENT=1 CERT=mycert make install
 ```
 The Makefile also assumes that `GOPATH` is single-valued, not colon-separated.
 
