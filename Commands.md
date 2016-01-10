@@ -28,7 +28,7 @@ Once inside a debugging session, the following commands may be used:
 
 * `breakpoints` - Print information on all active breakpoints.
 
-* `print <expression>` - Evaluate an [[expression|Expression]].
+* `print <expression>` - Evaluate an [[expression|Expressions]].
 
 * `set <variable> <value>` - Change the value of a variable (only implemented for numeric variables).
 
