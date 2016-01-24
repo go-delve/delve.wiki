@@ -2,7 +2,7 @@ Delve requires Go 1.5 or greater to build and expects `GO15VENDOREXPERIMENT` to 
 
 #### Linux
 
-##### 1) Install the binary
+##### 1) Make and install the `dlv` binary
 ```
 $ GO15VENDOREXPERIMENT=1 make install
 ```
@@ -49,14 +49,19 @@ The makefile is only necessary to help facilitate the process of building and co
 
 Install [MinGW-W64](http://sourceforge.net/projects/mingw-w64/) to get a GCC toolchain which is required to [build with CGO on Windows](https://github.com/golang/go/wiki/cgo#windows).
 
-##### 2) Install the binary
+You should select:
+
+* Version: Latest available (`5.3.0` at time of writing)
+* Architecture: `x86_64`
+* Threads: `posix` (shouldn't actually matter)
+* Exception: `seh` (shouldn't actually matter)
+* Build revision: Latest available (`0` at time of writing)
+
+
+##### 2) Make and install the `dlv` binary
 ```
-$ GO15VENDOREXPERIMENT=1 make install
+$ set GO15VENDOREXPERIMENT=1 
+$ mingw32-make install
 ```
 
-You're done! If that didn't seem to work correctly, the following works to retrieve dependencies and install to $GOPATH/bin
-
-```
-go get -v -u github.com/peterh/liner github.com/derekparker/delve/cmd/dlv
-```
-
+You're done!
