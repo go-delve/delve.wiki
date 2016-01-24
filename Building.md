@@ -42,3 +42,21 @@ $ GO15VENDOREXPERIMENT=1 CERT=mycert make install
 The Makefile also assumes that `GOPATH` is single-valued, not colon-separated.
 
 The makefile is only necessary to help facilitate the process of building and codesigning.
+
+#### Windows
+
+##### 1) Install MinGW
+
+Install [MinGW-W64](http://sourceforge.net/projects/mingw-w64/) to get a GCC toolchain which is required to [build with CGO on Windows](https://github.com/golang/go/wiki/cgo#windows).
+
+##### 2) Install the binary
+```
+$ GO15VENDOREXPERIMENT=1 make install
+```
+
+You're done! If that didn't seem to work correctly, the following works to retrieve dependencies and install to $GOPATH/bin
+
+```
+go get -v -u github.com/peterh/liner github.com/derekparker/delve/cmd/dlv
+```
+
