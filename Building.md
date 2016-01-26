@@ -45,6 +45,9 @@ The makefile is only necessary to help facilitate the process of building and co
 
 #### Windows
 
+If you have a unix-y shell on Windows ([MSYS2](http://sourceforge.net/p/msys2/wiki/MSYS2%20installation/), [CYGWIN](https://cygwin.com/install.html) or other), follow the Linux installation directions above.  
+
+From a standard Windows `cmd` shell, use the following steps:
 ##### 1) Install MinGW
 
 Install [MinGW-W64](http://sourceforge.net/projects/mingw-w64/) to get a GCC toolchain which is required to [build with CGO on Windows](https://github.com/golang/go/wiki/cgo#windows).
