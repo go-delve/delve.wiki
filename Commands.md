@@ -8,7 +8,7 @@ Once inside a debugging session, the following commands may be used:
 
 * `clear $breakpointID` - Remove select breakpoint.
 
-* `trace` - Set a tracepoint. Syntax identical to breakpoints.
+* `trace` - Set a tracepoint. Syntax identical to breakpoints. Example: `trace foo.go:13 i`
 
 * `continue` - Run until breakpoint or program termination.
 
