@@ -23,5 +23,5 @@ Try running `DevToolsSecurity -enable` to eliminate the prompt. See `man DevTool
 
 ##### Install with "go get" ($GOPATH/bin)
 ```
-go get -v -u github.com/peterh/liner github.com/derekparker/delve/cmd/dlv
+go get -v -u github.com/derekparker/delve/cmd/dlv
 ```
