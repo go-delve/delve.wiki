@@ -4,9 +4,13 @@ Once inside a debugging session, the following commands may be used:
 
 * `restart` - Restart the process, killing the current one if it is running.
 
-* `break (break <address> [-stack <n>|-goroutine|<variable name>]*)` - Set a breakpoint. Example: `break foo.go:13` or `break main.main`. For the syntax of *address* see [Location Specifiers](Location-specifiers).
+* `break (break [<name>] <address>)` - Set a breakpoint. Example: `break foo.go:13` or `break main.main`. For the syntax of *address* see [Location Specifiers](Location-specifiers).
 
-* `clear $breakpointID` - Remove select breakpoint.
+* `condition <breakpoint id or name> <expression>` - Specifies that the breakpoint should only trigger when the expression returns true. To set a breakpoint only on a specific goroutine use `runtime.curg.goid`.
+
+* `on <breakpoint id or name> <command>` - Executes a command when the breakpoint is triggered. Supported commands: `print <expression>`, `stack [<depth>] [-full]` and `goroutine`.
+
+* `clear <breakpoint id or name>` - Remove select breakpoint.
 
 * `trace` - Set a tracepoint. Syntax identical to breakpoints. Example: `trace foo.go:13 i`
 
