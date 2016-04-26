@@ -1,3 +1,0 @@
-* In-scope variable setting
-* Ability to call functions
-* More...
