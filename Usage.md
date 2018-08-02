@@ -1,0 +1,1 @@
+--service-ports=http:3000,grpc:8000
