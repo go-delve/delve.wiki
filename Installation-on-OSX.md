@@ -1,1 +1,1 @@
-Moved to https://github.com/derekparker/delve/blob/master/Documentation/installation/osx/install.md
+Moved to https://github.com/go-delve/delve/blob/master/Documentation/installation/osx/install.md
