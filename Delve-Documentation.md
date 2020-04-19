@@ -1,1 +1,1 @@
-Moved to https://github.com/derekparker/delve/tree/master/Documentation
+Moved to https://github.com/go-delve/delve/tree/master/Documentation
