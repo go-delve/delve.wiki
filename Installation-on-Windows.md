@@ -1,1 +1,1 @@
-Moved to [https://github.com/go-delve/delve/blob/master/Documentation/installation/windows/install.md](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
+Moved to [https://github.com/go-delve/delve/blob/master/Documentation/installation/windows/install.md](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
